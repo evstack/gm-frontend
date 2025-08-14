@@ -2026,7 +2026,7 @@
     "@noble/hashes" "^1.0.0"
     protobufjs "^6.8.8"
 
-"@cosmjs/amino@0.29.4", "@cosmjs/amino@^0.29.4":
+"@cosmjs/amino@0.29.4":
   version "0.29.4"
   resolved "https://registry.npmjs.org/@cosmjs/amino/-/amino-0.29.4.tgz"
   integrity sha512-FBjaJ4oUKFtH34O7XjUk370x8sF7EbXD29miXrm0Rl5GEtEORJgQwutXQllHo5gBkpOxC+ZQ40CibXhPzH7G7A==
@@ -2036,7 +2036,7 @@
     "@cosmjs/math" "^0.29.4"
     "@cosmjs/utils" "^0.29.4"
 
-"@cosmjs/amino@^0.29.5":
+"@cosmjs/amino@^0.29.4", "@cosmjs/amino@^0.29.5":
   version "0.29.5"
   resolved "https://registry.npmjs.org/@cosmjs/amino/-/amino-0.29.5.tgz"
   integrity sha512-Qo8jpC0BiziTSUqpkNatBcwtKNhCovUnFul9SlT/74JUCdLYaeG5hxr3q1cssQt++l4LvlcpF+OUXL48XjNjLw==
@@ -2045,6 +2045,16 @@
     "@cosmjs/encoding" "^0.29.5"
     "@cosmjs/math" "^0.29.5"
     "@cosmjs/utils" "^0.29.5"
+
+"@cosmjs/amino@^0.36.0":
+  version "0.36.0"
+  resolved "https://registry.yarnpkg.com/@cosmjs/amino/-/amino-0.36.0.tgz#e365bc1973ffdc8cf64f0ff534e3e70054c49c85"
+  integrity sha512-PxK3+1smz5N1dxJjSSsvvZdHdSM2zuUAIP6ppYLGBcYmAKlK6hJ1vR1Ity+HLKusqo22bj0CY9m3QaeLNsSPww==
+  dependencies:
+    "@cosmjs/crypto" "^0.36.0"
+    "@cosmjs/encoding" "^0.36.0"
+    "@cosmjs/math" "^0.36.0"
+    "@cosmjs/utils" "^0.36.0"
 
 "@cosmjs/cosmwasm-stargate@0.29.5":
   version "0.29.5"
@@ -2076,10 +2086,32 @@
     elliptic "^6.5.4"
     libsodium-wrappers "^0.7.6"
 
+"@cosmjs/crypto@^0.36.0":
+  version "0.36.0"
+  resolved "https://registry.yarnpkg.com/@cosmjs/crypto/-/crypto-0.36.0.tgz#f7fbb69ca26009617385af45b1b0e7b6843eeff2"
+  integrity sha512-IdzJETWBfMlJIpWmcAi4wiAa0sdHKZDbxKdhasrpSLvhwIItXBYMvApCFx6zr+V/Hby4KnsWduI7HomiRDFr+g==
+  dependencies:
+    "@cosmjs/encoding" "^0.36.0"
+    "@cosmjs/math" "^0.36.0"
+    "@cosmjs/utils" "^0.36.0"
+    "@noble/ciphers" "^1.3.0"
+    "@noble/curves" "^1.9.2"
+    "@noble/hashes" "^1"
+    hash-wasm "^4.12.0"
+
 "@cosmjs/encoding@^0.29.4", "@cosmjs/encoding@^0.29.5":
   version "0.29.5"
   resolved "https://registry.npmjs.org/@cosmjs/encoding/-/encoding-0.29.5.tgz"
   integrity sha512-G4rGl/Jg4dMCw5u6PEZHZcoHnUBlukZODHbm/wcL4Uu91fkn5jVo5cXXZcvs4VCkArVGrEj/52eUgTZCmOBGWQ==
+  dependencies:
+    base64-js "^1.3.0"
+    bech32 "^1.1.4"
+    readonly-date "^1.0.0"
+
+"@cosmjs/encoding@^0.36.0":
+  version "0.36.0"
+  resolved "https://registry.yarnpkg.com/@cosmjs/encoding/-/encoding-0.36.0.tgz#d55c7e3965a87a4fe97060038a43ccda62088da1"
+  integrity sha512-xFJNd1096EqNxTsdOJN+DODC5HxKmqY0L2iWEnvPFq9UD/W2olYnv0bxV0S+XTs5tF/8/NAZHU3KXxeHTZ97DA==
   dependencies:
     base64-js "^1.3.0"
     bech32 "^1.1.4"
@@ -2093,6 +2125,14 @@
     "@cosmjs/stream" "^0.29.5"
     xstream "^11.14.0"
 
+"@cosmjs/json-rpc@^0.36.0":
+  version "0.36.0"
+  resolved "https://registry.yarnpkg.com/@cosmjs/json-rpc/-/json-rpc-0.36.0.tgz#554ee63ece66e4d15ce2872fe21f37d9381e8ada"
+  integrity sha512-7cGE8cBFGrtAHsadYWFOWv0bNaK0VPNzquzU/Naj+3twgnppaGbRBrTLw3iwhqrg+Cvb9KwSYPHzaUsavojUWQ==
+  dependencies:
+    "@cosmjs/stream" "^0.36.0"
+    xstream "^11.14.0"
+
 "@cosmjs/math@^0.29.4", "@cosmjs/math@^0.29.5":
   version "0.29.5"
   resolved "https://registry.npmjs.org/@cosmjs/math/-/math-0.29.5.tgz"
@@ -2100,7 +2140,12 @@
   dependencies:
     bn.js "^5.2.0"
 
-"@cosmjs/proto-signing@0.29.4", "@cosmjs/proto-signing@^0.29.4":
+"@cosmjs/math@^0.36.0":
+  version "0.36.0"
+  resolved "https://registry.yarnpkg.com/@cosmjs/math/-/math-0.36.0.tgz#bbc272738f0758d6f8bd0bba2a57b3e2c580f68d"
+  integrity sha512-vLXHInZA87QXgOxGJDc2nJa4/4oPFOdQtuxD6BL5xrYI1T0G/dk06hu4gXu4Tn3YuB8R5dWGS0u5AnlNv9LeYw==
+
+"@cosmjs/proto-signing@0.29.4":
   version "0.29.4"
   resolved "https://registry.npmjs.org/@cosmjs/proto-signing/-/proto-signing-0.29.4.tgz"
   integrity sha512-GdLOhMd54LZgG+kHf7uAWGYDT628yVhXPMWaG/1i3f3Kq4VsZgFBwJhhziM5kWblmFjBOhooGRwLrBnOxMusCg==
@@ -2113,7 +2158,7 @@
     cosmjs-types "^0.5.2"
     long "^4.0.0"
 
-"@cosmjs/proto-signing@^0.29.5":
+"@cosmjs/proto-signing@^0.29.4", "@cosmjs/proto-signing@^0.29.5":
   version "0.29.5"
   resolved "https://registry.npmjs.org/@cosmjs/proto-signing/-/proto-signing-0.29.5.tgz"
   integrity sha512-QRrS7CiKaoETdgIqvi/7JC2qCwCR7lnWaUsTzh/XfRy3McLkEd+cXbKAW3cygykv7IN0VAEIhZd2lyIfT8KwNA==
@@ -2126,12 +2171,34 @@
     cosmjs-types "^0.5.2"
     long "^4.0.0"
 
+"@cosmjs/proto-signing@^0.36.0":
+  version "0.36.0"
+  resolved "https://registry.yarnpkg.com/@cosmjs/proto-signing/-/proto-signing-0.36.0.tgz#1b6af7ba0d4db9204278d20511c342c9074867ce"
+  integrity sha512-RoZOQGG9njlzArNeAfYYQ136tdi5hNBleC/r7V8HPkROpMfSuQZF3yP6ukBvt5KkNzNge4YZKqFkwINBR/Vyew==
+  dependencies:
+    "@cosmjs/amino" "^0.36.0"
+    "@cosmjs/crypto" "^0.36.0"
+    "@cosmjs/encoding" "^0.36.0"
+    "@cosmjs/math" "^0.36.0"
+    "@cosmjs/utils" "^0.36.0"
+    cosmjs-types "^0.10.1"
+
 "@cosmjs/socket@^0.29.5":
   version "0.29.5"
   resolved "https://registry.npmjs.org/@cosmjs/socket/-/socket-0.29.5.tgz"
   integrity sha512-5VYDupIWbIXq3ftPV1LkS5Ya/T7Ol/AzWVhNxZ79hPe/mBfv1bGau/LqIYOm2zxGlgm9hBHOTmWGqNYDwr9LNQ==
   dependencies:
     "@cosmjs/stream" "^0.29.5"
+    isomorphic-ws "^4.0.1"
+    ws "^7"
+    xstream "^11.14.0"
+
+"@cosmjs/socket@^0.36.0":
+  version "0.36.0"
+  resolved "https://registry.yarnpkg.com/@cosmjs/socket/-/socket-0.36.0.tgz#41a13e91b8b097c51f9f3c1b300c1015cb9b41f0"
+  integrity sha512-rAeGDyQjIFWsP6DPSTJKUP9RDW6ZM5Cm074xKG/0Tdghn0kkOaQCzwJru4SSPWi7MOlOkoZHyEMATQiNA/cQ6Q==
+  dependencies:
+    "@cosmjs/stream" "^0.36.0"
     isomorphic-ws "^4.0.1"
     ws "^7"
     xstream "^11.14.0"
@@ -2154,7 +2221,21 @@
     protobufjs "~6.11.3"
     xstream "^11.14.0"
 
-"@cosmjs/stargate@0.29.5", "@cosmjs/stargate@^0.29.5":
+"@cosmjs/stargate@0.36.0":
+  version "0.36.0"
+  resolved "https://registry.yarnpkg.com/@cosmjs/stargate/-/stargate-0.36.0.tgz#a30d981c5e921f7bfc676ed1cf0544fdc0cf7ed2"
+  integrity sha512-FMRPF72WyLXGTU8qWpN2ZoxOY4gfRmg7vZoO99Ru8Gt21GS95JYO+RJFTfYlP9pT7Ni6S74rxCPNqkeHMqKp6w==
+  dependencies:
+    "@cosmjs/amino" "^0.36.0"
+    "@cosmjs/encoding" "^0.36.0"
+    "@cosmjs/math" "^0.36.0"
+    "@cosmjs/proto-signing" "^0.36.0"
+    "@cosmjs/stream" "^0.36.0"
+    "@cosmjs/tendermint-rpc" "^0.36.0"
+    "@cosmjs/utils" "^0.36.0"
+    cosmjs-types "^0.10.1"
+
+"@cosmjs/stargate@^0.29.5":
   version "0.29.5"
   resolved "https://registry.npmjs.org/@cosmjs/stargate/-/stargate-0.29.5.tgz"
   integrity sha512-hjEv8UUlJruLrYGJcUZXM/CziaINOKwfVm2BoSdUnNTMxGvY/jC1ABHKeZUYt9oXHxEJ1n9+pDqzbKc8pT0nBw==
@@ -2179,6 +2260,13 @@
   dependencies:
     xstream "^11.14.0"
 
+"@cosmjs/stream@^0.36.0":
+  version "0.36.0"
+  resolved "https://registry.yarnpkg.com/@cosmjs/stream/-/stream-0.36.0.tgz#fc71009b6244d1c52f14888b8370b349f28a8d5f"
+  integrity sha512-gMezM+symoCWnJlrOJ5lxB+tVNUm9JUwFR3dpHzdccGTh1Sb7oVCf6VFias85O1j0fLkCIfQR2BI/RoX97+CGQ==
+  dependencies:
+    xstream "^11.14.0"
+
 "@cosmjs/tendermint-rpc@^0.29.4", "@cosmjs/tendermint-rpc@^0.29.5":
   version "0.29.5"
   resolved "https://registry.npmjs.org/@cosmjs/tendermint-rpc/-/tendermint-rpc-0.29.5.tgz"
@@ -2195,10 +2283,30 @@
     readonly-date "^1.0.0"
     xstream "^11.14.0"
 
+"@cosmjs/tendermint-rpc@^0.36.0":
+  version "0.36.0"
+  resolved "https://registry.yarnpkg.com/@cosmjs/tendermint-rpc/-/tendermint-rpc-0.36.0.tgz#bb52d46152b2e5f6ca3dbd540fe1d8fd6eae0c73"
+  integrity sha512-dTh4L1RR22JszFbZqM3i0ITPTHhrs5mUqyyeP7lEebgtLrKgzCAqsWPnqfsC6ALFhMzbeApWebG2YR9W2W68zg==
+  dependencies:
+    "@cosmjs/crypto" "^0.36.0"
+    "@cosmjs/encoding" "^0.36.0"
+    "@cosmjs/json-rpc" "^0.36.0"
+    "@cosmjs/math" "^0.36.0"
+    "@cosmjs/socket" "^0.36.0"
+    "@cosmjs/stream" "^0.36.0"
+    "@cosmjs/utils" "^0.36.0"
+    readonly-date "^1.0.0"
+    xstream "^11.14.0"
+
 "@cosmjs/utils@^0.29.4", "@cosmjs/utils@^0.29.5":
   version "0.29.5"
   resolved "https://registry.npmjs.org/@cosmjs/utils/-/utils-0.29.5.tgz"
   integrity sha512-m7h+RXDUxOzEOGt4P+3OVPX7PuakZT3GBmaM/Y2u+abN3xZkziykD/NvedYFvvCCdQo714XcGl33bwifS9FZPQ==
+
+"@cosmjs/utils@^0.36.0":
+  version "0.36.0"
+  resolved "https://registry.yarnpkg.com/@cosmjs/utils/-/utils-0.36.0.tgz#d47fe3f8ed37b5fc4174f554c901883697fb71b0"
+  integrity sha512-QXyHnxDHdkj+qZZDk+CSOeEXpkPRBvMPKQ7EiEO7wuJQpMIlF3F4CSuEBuYPQOPRDP6qsKS+rj47pXoE2Kr4dw==
 
 "@cosmology-ui/react@^0.1.21":
   version "0.1.21"
@@ -3012,6 +3120,23 @@
   version "12.2.5"
   resolved "https://registry.yarnpkg.com/@next/swc-win32-x64-msvc/-/swc-win32-x64-msvc-12.2.5.tgz#20fed129b04a0d3f632c6d0de135345bb623b1e4"
   integrity sha512-7h5/ahY7NeaO2xygqVrSG/Y8Vs4cdjxIjowTZ5W6CKoTKn7tmnuxlUc2h74x06FKmbhAd9agOjr/AOKyxYYm9Q==
+
+"@noble/ciphers@^1.3.0":
+  version "1.3.0"
+  resolved "https://registry.yarnpkg.com/@noble/ciphers/-/ciphers-1.3.0.tgz#f64b8ff886c240e644e5573c097f86e5b43676dc"
+  integrity sha512-2I0gnIVPtfnMw9ee9h1dJG7tp81+8Ob3OJb3Mv37rx5L40/b0i7djjCVvGOVqc9AEIQyvyu1i6ypKdFw8R8gQw==
+
+"@noble/curves@^1.9.2":
+  version "1.9.6"
+  resolved "https://registry.yarnpkg.com/@noble/curves/-/curves-1.9.6.tgz#b45ebedca85bb75782f6be7e7f120f0c423c99e0"
+  integrity sha512-GIKz/j99FRthB8icyJQA51E8Uk5hXmdyThjgQXRKiv9h0zeRlzSCLIzFw6K1LotZ3XuB7yzlf76qk7uBmTdFqA==
+  dependencies:
+    "@noble/hashes" "1.8.0"
+
+"@noble/hashes@1.8.0":
+  version "1.8.0"
+  resolved "https://registry.yarnpkg.com/@noble/hashes/-/hashes-1.8.0.tgz#cee43d801fcef9644b11b8194857695acd5f815a"
+  integrity sha512-jCs9ldd7NwzpgXDIf6P3+NrHh9/sD6CQdxHyjQI+h/6rDNo88ypBxxz45UDuZHz9r3tNz7N/VInSVoVdtXEI4A==
 
 "@noble/hashes@^1", "@noble/hashes@^1.0.0":
   version "1.1.5"
@@ -4538,6 +4663,11 @@ cosmiconfig@^7.0.0:
     path-type "^4.0.0"
     yaml "^1.10.0"
 
+cosmjs-types@^0.10.1:
+  version "0.10.1"
+  resolved "https://registry.yarnpkg.com/cosmjs-types/-/cosmjs-types-0.10.1.tgz#6069a42673c36aa9567b8c5fb277ab3bda86dccd"
+  integrity sha512-CENXb4O5GN+VyB68HYXFT2SOhv126Z59631rZC56m8uMWa6/cSlFeai8BwZGT1NMepw0Ecf+U8XSOnBzZUWh9Q==
+
 cosmjs-types@^0.5.2:
   version "0.5.2"
   resolved "https://registry.npmjs.org/cosmjs-types/-/cosmjs-types-0.5.2.tgz"
@@ -5678,6 +5808,11 @@ hash-base@^3.0.0:
     inherits "^2.0.4"
     readable-stream "^3.6.0"
     safe-buffer "^5.2.0"
+
+hash-wasm@^4.12.0:
+  version "4.12.0"
+  resolved "https://registry.yarnpkg.com/hash-wasm/-/hash-wasm-4.12.0.tgz#f9f1a9f9121e027a9acbf6db5d59452ace1ef9bb"
+  integrity sha512-+/2B2rYLb48I/evdOIhP+K/DD2ca2fgBjp6O+GBEnCDk2e4rpeXIK8GvIyRPjTezgmWn9gmKwkQjjx6BtqDHVQ==
 
 hash.js@^1.0.0, hash.js@^1.0.3, hash.js@~1.1.7:
   version "1.1.7"
